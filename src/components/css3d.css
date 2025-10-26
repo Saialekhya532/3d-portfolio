@@ -1,0 +1,30 @@
+/* .stage {
+  perspective: 1000px;
+  height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, #0f172a, #0b1220);
+}
+.card {
+  width: 340px;
+  height: 440px;
+  transform-style: preserve-3d;
+  transition: transform 600ms;
+}
+.stage:hover .card { transform: rotateY(180deg); }
+.card__face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: #111827;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.card__face--front { background: white; }
+.card__face--back { background: #111827; color: white; transform: rotateY(180deg); } */

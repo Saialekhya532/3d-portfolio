@@ -1,0 +1,95 @@
+{
+  "name": "Sai Alekhya",
+  "title": "Frontend Engineer",
+  "summary": [
+    "Dedicated MERN Full Stack Developer with expertise in modern web technologies and a passion for building scalable, user-centric, and innovative digital solutions. Seeking a challenging role that fosters professional growth and provides opportunities to apply, expand, and enhance technical skills in solving complex real-world problems."
+  ],
+  "contact": {
+    "email": "maddulasaialekhya11@gmail.com",
+    "location": "Bengaluru, Karnataka"
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.Js",
+    "Redux / RTK",
+    "Redux Thunk",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Node.Js",
+    "Express.Js",
+    "SQL",
+    "MongoDB",
+    "Git",
+    "JIRA",
+    "AI Tools"
+  ],
+  "experience": [
+    {
+      "company": "AJS Innovations, Hyderabad",
+      "role": "Full Stack Developer",
+      "start": "Jan 2023",
+      "end": "May 2025",
+      "bullets": [
+        "Developed reusable React components and applied efficient state management (Hooks & Context API). This reduced redundant code and improved maintainability across projects."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Invitd",
+      "desc": [
+        " Built responsive invitation themes and a dynamic admin panel using React and TailwindCSS for seamless UI/UX.",
+        " Implemented secure user authentication with JWT and managed global state using Redux.",
+        " Developed backend services with Node.js, Express.js, Mongoose, and MongoDB to ensure efficient data storage, retrieval, and scalability."
+      ],
+      "link": "https://github.com/you/3d-portfolio"
+    },
+    {
+      "name": "Pixelq",
+      "desc": [
+        " Developed an innovative event management platform using ReactJS, Redux, and TailwindCSS for a responsive and modern interface.",
+        " Integrated Google Drive OAuth for secure authentication and leveraged Google Drive storage for efficient file management.",
+        " Implemented interactive features (photo selection, ratings, and comments) that increased user engagement by 35% and improved event participation."
+      ],
+      "link": "https://github.com/you/3d-portfolio"
+    }
+  ],
+  "internship": [
+    {
+      "company": "Jspiders, Hyderabad",
+      "role": "Junior Web Developer (Internship)",
+      "start": "Nov 2021",
+      "end": "Nov 2022",
+      "bullets": [
+        " Gained hands-on experience in designing and developing full-stack web applications using MongoDB, Express.js, React.js, and Node.js (MERN stack).",
+        " Developed and integrated RESTful APIs using Express.js and Node.js to handle CRUD operations, authentication, and data management.",
+        " Applied Git and GitHub for version control, collaborating on projects through pull requests, code reviews, and branching strategies.",
+        " Utilized Postman for API testing and debugging, ensuring smooth client-server communication.",
+        " Learned to use developer tools (Chrome DevTools, React Developer Tools) for performance monitoring and debugging.",
+        " Gained exposure to state management libraries like Redux/Context API for handling complex application states."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "college": "JNTU Kakinada",
+      "role": "B.Tech in Computer Science and Engineering",
+      "start": "2017",
+      "end": "2022"
+    },
+    {
+      "college": "Sri Chaitanya Junior College",
+      "role": "Intermediate - MPC",
+      "start": "2015",
+      "end": "2017"
+    },
+    {
+      "college": "Z P High School",
+      "role": "SSC - State Board",
+      "start": "2014",
+      "end": "2015"
+    }
+  ]
+}
